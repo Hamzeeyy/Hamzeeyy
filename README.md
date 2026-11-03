@@ -1,24 +1,26 @@
-# Hi, I'm Hamza Rasheed 👋
+# Hamza Rasheed
 
-**Computer Science & Energy Automation Engineer** | M.Sc. Student at Åland University of Applied Sciences  
-*Bridging CS, Machine Learning, and Power Systems for Predictive Maintenance & Smart Grid Automation.*
+**Building Automation Engineer** · HVAC control · BMS data analytics · Energy optimization
+M.Eng. Energy Automation and Sustainable Engineering (Åland UAS) · B.S. Computer Science (IST)
 
-📍 **Based in:** Helsinki, Finland  
-📧 **Email:** hamza.eu.fi@gmail.com  
-💼 **LinkedIn:** [Hamza Rasheed](https://www.linkedin.com)  
-
----
-
-### ⚡ About Me
-I specialize at the intersection of **Computer Science** and **Energy Automation**, applying data-driven algorithms, Machine Learning, and physical domain modeling to smart energy infrastructure. My primary focus is on **Predictive Maintenance (PdM)**, fault detection, and anomaly diagnosis for power grids, battery storage (BESS), and industrial automation systems.
-
-- 🛠️ **Core Expertise:** Predictive Maintenance (PdM), Anomaly Detection, ML for Power Systems, Grid Dynamics, Condition Monitoring.
-- 🎯 **Current Focus:** Seeking roles in Predictive Maintenance Engineering, Smart Grid Software, Energy Automation, and Data Center Infrastructure in Finland.
+📍 Helsinki, Finland · Open to junior Building Automation / BMS roles in Finland
+📧 hamza.eu.fi@gmail.com · [LinkedIn](https://www.linkedin.com/in/hamzeeyy)
 
 ---
 
-### 🛠️ Tech Stack & Tools
-- **CS & Data Science:** Python (Pandas, NumPy, Scikit-learn), SQL, Data Structures & Algorithms, Git/GitHub
-- **Modeling & Control:** MATLAB, Simulink, Physics-Informed ML, Dynamic Thermal & Control Loops (PI/PID)
-- **Monitoring & Analytics:** Power BI Dashboards, Time-Series Data Analysis, Fault Diagnostics
-- **Domains:** Predictive Maintenance, Smart Grids, BESS Optimization, Microgrid Control, Data Center Power Systems
+## What I do
+
+Most building energy waste sits in the control logic, not the hardware. I model control loops and analyze the data they produce — bridging the gap between energy simulation and real building performance.
+
+## Featured Projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [Nordic Microgrid Grid Stability](https://github.com/Hamzeeyy/Nordic-Microgrid-Grid-Stability) | Modeled a grid-connected microgrid system to analyze stability and control responses under varying load conditions. Demonstrates strong foundation in control theory, system modeling, and energy dynamics — directly transferable to BMS and HVAC loop tuning. | MATLAB, Simulink |
+
+## Tech stack
+
+**Control & Modeling:** MATLAB, Simulink, PI/PID control, system dynamics
+**Data & Analysis:** Python (pandas, NumPy), SQL, time-series analysis, data visualization
+**Workflow:** Git/GitHub, VS Code, Jupyter
+**Protocols:** BACnet, Modbus (foundational knowledge)
